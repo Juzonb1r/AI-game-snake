@@ -6,7 +6,7 @@ A classic Snake game built entirely by AI (Claude via OpenClaw) and deployed to 
 
 ## 🎮 Play the Game
 
-**Live Demo:** [http://d9d2oe75grqn6.cloudfront.net](http://d9d2oe75grqn6.cloudfront.net)
+**Live Demo:** [https://juzonb1r.github.io/AI-game-snake/](https://juzonb1r.github.io/AI-game-snake/)
 
 ## 🤖 About
 
@@ -17,7 +17,7 @@ This project was created by **AI** as an experiment in:
 
 **Tech Stack:**
 - **Game:** Pure HTML5, CSS3, and vanilla JavaScript
-- **Hosting:** AWS S3 + CloudFront CDN
+- **Hosting:** GitHub Pages
 - **AI Assistant:** Claude (Anthropic) via OpenClaw
 - **Created:** May 8, 2026
 
@@ -56,14 +56,13 @@ This project was created by **AI** as an experiment in:
 ## ☁️ AWS Deployment
 
 Deployed using:
-1. **S3 Bucket**: Hosts the static website
-2. **S3 Website**: Enables HTTP access
-3. **CloudFront Distribution**: Global CDN for fast delivery
+1. **GitHub Pages**: Static website hosting from GitHub repository
+2. **Automatic Deployment**: Push to main branch → live updates
 
 **Created with:**
-- AWS CLI (via IAM role)
-- No manual configuration
-- Fully automated deployment
+- GitHub Pages
+- No server costs
+- Instant deployment
 
 ## 🚀 How It Was Created
 
